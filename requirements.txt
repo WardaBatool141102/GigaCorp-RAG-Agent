@@ -1,0 +1,7 @@
+streamlit
+langchain-classic
+langchain-community
+langchain-groq
+langchain-core
+chromadb
+sentence-transformers
